@@ -1,0 +1,21 @@
+h1 {
+  color: darkred;
+  text-align: center;
+}
+
+body{
+  background-color: lightblue ;
+}
+
+button{
+  text-align: center;
+}
+
+table{
+  border-style: solid;
+  border-color: black;
+   margin-top: 100px;
+  margin-bottom: 100px;
+  margin-right: 150px;
+  margin-left: 80px;
+}
